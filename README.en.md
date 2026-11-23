@@ -4,6 +4,10 @@ Run a quadruped inspection robot in a Gazebo factory. Use the browser dashboard 
 
 [Quick start](#quick-start-try-the-dashboard) · [Full simulation](#next-steps) · [简体中文](README.md)
 
+**Stack:** React + TypeScript + Vite (dashboard) · ROS 2 + C++ (robot control) · Gazebo + Nav2 (simulation and navigation) · MQTT (telemetry).
+
+![Robot Dog inspection dashboard with the fleet, site map and selected robot telemetry](docs/images/dashboard.png)
+
 ## Quick start: try the dashboard
 
 You need Git and Node.js 22.12 or later (with npm). This walkthrough uses built-in sample data and needs no ROS 2, robot or MQTT broker.
